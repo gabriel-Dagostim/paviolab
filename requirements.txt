@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+lightgbm
+scikit-learn
+requests
+pyarrow
+websocket-client

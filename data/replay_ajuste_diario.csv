@@ -1,0 +1,16 @@
+janela,metodo,trades,acerto,lucro_u,dias_lucro
+janela_3d,A_fixo,8964,0.5513,228.1,35/56
+janela_3d,B_balde,3569,0.5475,65.4,32/56
+janela_3d,C_regra,6499,0.5547,206.3,38/56
+janela_3d,D_limiar,6799,0.5513,172.3,35/56
+janela_3d,E_balde+limiar,2945,0.5436,32.9,32/56
+janela_7d,A_fixo,8267,0.5505,197.9,32/52
+janela_7d,B_balde,4598,0.5465,76.2,29/52
+janela_7d,C_regra,5736,0.5479,110.0,33/52
+janela_7d,D_limiar,6181,0.5527,172.8,31/52
+janela_7d,E_balde+limiar,3712,0.5498,84.3,30/52
+janela_14d,A_fixo,7021,0.5484,140.0,27/45
+janela_14d,B_balde,4063,0.5489,84.8,26/45
+janela_14d,C_regra,4579,0.549,97.0,26/45
+janela_14d,D_limiar,5290,0.5433,55.6,27/45
+janela_14d,E_balde+limiar,3342,0.5452,46.9,26/45

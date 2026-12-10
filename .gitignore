@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+history_max/
+*.parquet
+.env
+segredos*

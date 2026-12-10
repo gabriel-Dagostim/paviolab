@@ -1,0 +1,583 @@
+[
+ {
+  "symbol": "ETHUSDT",
+  "tag": "pa_climax_fade",
+  "prio": 0.5841,
+  "evid": "jun-out/2026 +6s 58.8% +10s 58.4% n=1695; OOS 2023-26 55.5% n=11954 (Antigravity)",
+  "ao_vivo": "3/6"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "EXHAUST",
+  "prio": 0.5772,
+  "evid": "doutrina jun-out/2026 +5s 57.7% +10s 58.1% n=272",
+  "ao_vivo": "1/2"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "CLIMAX",
+  "prio": 0.5741,
+  "evid": "doutrina jun-out/2026 +5s 57.8% +10s 57.4% n=1909",
+  "ao_vivo": "1/2"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "mr_streak_exhaustion_4",
+  "prio": 0.5738,
+  "evid": "jun-out/2026 +6s 57.9% +10s 57.4% n=1192; OOS 2023-26 56.7% n=9031 (Antigravity)",
+  "ao_vivo": "5/5"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "EXHAUST",
+  "prio": 0.5736,
+  "evid": "doutrina jun-out/2026 +5s 57.4% +10s 58.9% n=265",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "pa_small_to_climax_fade",
+  "prio": 0.5733,
+  "evid": "jun-out/2026 +6s 57.3% +10s 58.0% n=600; OOS 2023-26 55.9% n=3668 (Antigravity)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "mr_ema21_overextension",
+  "prio": 0.5685,
+  "evid": "jun-out/2026 +6s 57.0% +10s 56.9% n=1701; OOS 2023-26 56.5% n=12830 (Antigravity)",
+  "ao_vivo": "1/2"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_bb25_no_doji_vol_spike_fade",
+  "prio": 0.5685,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 57.9% n=2636; jun-out/2026 +6s 61.8% n=348 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "mr_zscore_return_fade",
+  "prio": 0.5682,
+  "evid": "jun-out/2026 +6s 57.6% +10s 56.8% n=2110; OOS 2023-26 55.1% n=15610 (Antigravity)",
+  "ao_vivo": "1/1"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "mr_ema21_overextension",
+  "prio": 0.5675,
+  "evid": "jun-out/2026 +6s 57.0% +10s 56.8% n=1667; OOS 2023-26 55.2% n=10117 (Antigravity)",
+  "ao_vivo": "3/3"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_markov_double_impulse_fade",
+  "prio": 0.5657,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 57.6% n=4035; jun-out/2026 +6s 58.5% n=557 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "mr_bb_rsi_extreme",
+  "prio": 0.564,
+  "evid": "jun-out/2026 +6s 56.4% +10s 57.0% n=516; OOS 2023-26 56.2% n=4074 (Antigravity)",
+  "ao_vivo": "1/1"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "struct_vwap_session_revert",
+  "prio": 0.5616,
+  "evid": "jun-out/2026 +6s 56.2% +10s 56.2% n=2274; OOS 2023-26 55.5% n=18307 (Antigravity)",
+  "ao_vivo": "1/2"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_parabolic_blowoff_fade",
+  "prio": 0.5607,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 57.1% n=4985; jun-out/2026 +6s 58.7% n=717 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_curvature_exhaust_fade",
+  "prio": 0.5594,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.9% n=3247; jun-out/2026 +6s 57.8% n=497 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "pa_small_to_climax_fade",
+  "prio": 0.5587,
+  "status": "exploratoria",
+  "evid": "exploratoria: jun-out/2026 +6s 56.9% +10s 56.9% n=742; OOS 54.8% wl 53.3%",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "mr_bb_rsi_extreme",
+  "prio": 0.5586,
+  "status": "exploratoria",
+  "evid": "exploratoria: jun-out/2026 +6s 57.6% +10s 56.9% n=554; OOS 55.2% wl 53.5%",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "mr_ema21_overextension",
+  "prio": 0.5581,
+  "evid": "jun-out/2026 +6s 55.8% +10s 56.0% n=2032; OOS 2023-26 55.7% n=13767 (Antigravity)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "mr_bb25_snapback",
+  "prio": 0.5574,
+  "evid": "jun-out/2026 +6s 55.7% +10s 56.0% n=1681; OOS 2023-26 56.1% n=12182 (Antigravity)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_confluence_fade_2of5",
+  "prio": 0.5573,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.7% n=4814; jun-out/2026 +6s 58.5% n=706 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "V8B",
+  "prio": 0.557,
+  "status": "validada",
+  "evid": "v8b (v7 + literatura + indices) 2026 OOS 55,6% (n=20.120, todas); jun-out/2026 +6s ETH 55,7% n=2588",
+  "ao_vivo": "8/16"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_climax_errfilt_stretch_fade",
+  "prio": 0.5569,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.7% n=4616; jun-out/2026 +6s 57.1% n=686 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_whale_size_climax_fade",
+  "prio": 0.5568,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.7% n=3054; jun-out/2026 +6s 58.6% n=343 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_bb25_no_doji_vol_spike_fade",
+  "prio": 0.5564,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.6% n=2110; jun-out/2026 +6s 57.0% n=351 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_markov_strong_climax_fade",
+  "prio": 0.5564,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.6% n=2087; jun-out/2026 +6s 58.4% n=339 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_ema21_stretch_vol_accel_fade",
+  "prio": 0.5561,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.6% n=4536; jun-out/2026 +6s 57.2% n=690 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "MINER",
+  "prio": 0.556,
+  "status": "validada",
+  "evid": "58 regras de pares escolhidas so em 2019-23; teste 2024-26 56,7%; jun-out/2026 +6s 56,1% n=2235",
+  "ao_vivo": "0/1"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_linreg_slope_bb25_fade",
+  "prio": 0.5557,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.6% n=2931; jun-out/2026 +6s 58.1% n=418 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_ema21_stretch_vol_accel_fade",
+  "prio": 0.5553,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.5% n=5116; jun-out/2026 +6s 59.2% n=758 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_chop10_bb_rsi_fade",
+  "prio": 0.5552,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.5% n=2631; jun-out/2026 +6s 56.9% n=353 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_linreg_slope_bb25_fade",
+  "prio": 0.5549,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.5% n=2841; jun-out/2026 +6s 60.7% n=399 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_confluence_fade_2of5",
+  "prio": 0.5539,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.4% n=4084; jun-out/2026 +6s 57.0% n=626 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_climax_errfilt_stretch_fade",
+  "prio": 0.5537,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.4% n=3931; jun-out/2026 +6s 60.1% n=601 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_linreg_slope_bb25_fade",
+  "prio": 0.5536,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.4% n=2383; jun-out/2026 +6s 56.8% n=368 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "V6",
+  "prio": 0.553,
+  "evid": "v6 2021-26 honesto 57,2% BTC n=9908; jun-out/2026 +3-10s 54,8-56,0% n=588",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "V6",
+  "prio": 0.553,
+  "evid": "v6 2021-26 honesto 57,5% ETH n=7452; jun-out/2026 +3-10s 55,2-55,8% n=462",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_markov_strong_climax_fade",
+  "prio": 0.5528,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.3% n=2477; jun-out/2026 +6s 56.6% n=376 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_range9_false_break_fade",
+  "prio": 0.5519,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.2% n=6742; jun-out/2026 +6s 57.3% n=916 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "V7",
+  "prio": 0.551,
+  "status": "validada",
+  "evid": "v7 todas as velas 2021-26 honesto 58,8% ETH n=23121; jun-out/2026 conf>=0,56 +6s 55,3% n=1938",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "V8B",
+  "prio": 0.551,
+  "status": "validada",
+  "evid": "v8b jun-out/2026 +6s BTC 55,1% n=3609 (v7: 54,0%)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_curvature_exhaust_fade",
+  "prio": 0.5508,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.1% n=3996; jun-out/2026 +6s 56.4% n=608 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_confluence_fade_2of5",
+  "prio": 0.5504,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.0% n=4217; jun-out/2026 +6s 57.3% n=695 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_linreg_slope_bb25_fade",
+  "prio": 0.5502,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.0% n=2360; jun-out/2026 +6s 64.1% n=340 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_curvature_exhaust_fade",
+  "prio": 0.55,
+  "status": "validada",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.0% n=3800; jun-out/2026 +6s 57.5% n=564 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_range9_false_break_fade",
+  "prio": 0.5499,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.0% n=7309; jun-out/2026 +6s 56.1% n=1089 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_isolated_climax_low_eff_fade",
+  "prio": 0.5492,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.9% n=5714; jun-out/2026 +6s 57.2% n=853 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_dual_w10_w20_stretch_fade",
+  "prio": 0.5491,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.9% n=3409; jun-out/2026 +6s 56.9% n=492 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_streak4_imbalance_clean_fade",
+  "prio": 0.5485,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.9% n=2763; jun-out/2026 +6s 58.5% n=371 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_ema21_stretch_vol_accel_fade",
+  "prio": 0.5483,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.8% n=4705; jun-out/2026 +6s 59.2% n=757 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_parabolic_blowoff_fade",
+  "prio": 0.5479,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.8% n=4433; jun-out/2026 +6s 57.5% n=659 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_parabolic_blowoff_fade",
+  "prio": 0.5478,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.2% n=5389; jun-out/2026 +6s 55.8% n=778 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_dual_w10_w20_stretch_fade",
+  "prio": 0.5478,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.8% n=3713; jun-out/2026 +6s 56.3% n=536 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_curvature_exhaust_fade",
+  "prio": 0.5472,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.7% n=3315; jun-out/2026 +6s 57.6% n=538 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_markov_double_impulse_fade",
+  "prio": 0.5468,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.8% n=5253; jun-out/2026 +6s 55.7% n=828 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "s10_markov_strong_climax_fade",
+  "prio": 0.5466,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.3% n=2074; jun-out/2026 +6s 55.7% n=318 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_parabolic_blowoff_fade",
+  "prio": 0.5451,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.5% n=4489; jun-out/2026 +6s 57.4% n=680 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "V7",
+  "prio": 0.545,
+  "status": "exploratoria",
+  "evid": "v7 jun-out/2026 conf>=0,56 +6s 55,1% n=934 (+0s 53,6%)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_ema21_stretch_vol_accel_fade",
+  "prio": 0.5443,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.7% n=5093; jun-out/2026 +6s 55.4% n=774 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "mr_bb_rsi_extreme",
+  "prio": 0.5442,
+  "status": "suspensa_latencia",
+  "evid": "exploratoria: jun-out/2026 +6s 55.4% +10s 56.8% n=507; OOS 55.5% wl 53.9%",
+  "ao_vivo": "0/0",
+  "evid_suspensao": "28/11: +2 s jun-ago < 53,76% (regra); set-nov grupo suspenso 54,6% x mantidos 56,2%"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "s10_markov_strong_climax_fade",
+  "prio": 0.5441,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 58.2% n=2589; jun-out/2026 +6s 55.4% n=388 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "mr_streak_exhaustion_4",
+  "prio": 0.5438,
+  "status": "exploratoria",
+  "evid": "exploratoria: jun-out/2026 +6s 55.4% +10s 55.4% n=1226; OOS 54.5% wl 53.4%",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_confluence_fade_2of5",
+  "prio": 0.5429,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 56.0% n=4761; jun-out/2026 +6s 55.3% n=718 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "mr_ema21_overextension",
+  "prio": 0.542,
+  "status": "exploratoria",
+  "evid": "exploratoria: jun-out/2026 +6s 55.2% +10s 55.9% n=1672; OOS 55.5% wl 54.6%",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "mr_bb25_snapback",
+  "prio": 0.5418,
+  "status": "exploratoria",
+  "evid": "exploratoria: jun-out/2026 +6s 55.4% +10s 55.2% n=1794; OOS 56.1% wl 55.3%",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "s10_range9_false_break_fade",
+  "prio": 0.5414,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.1% n=6783; jun-out/2026 +6s 56.8% n=980 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "s10_climax_errfilt_stretch_fade",
+  "prio": 0.541,
+  "status": "exploratoria",
+  "evid": "sim10 Antigravity: OOS 2024-26 55.8% n=4700; jun-out/2026 +6s 55.1% n=726 (prio descontada 1 pp)",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "CLIMAX",
+  "prio": 0.5378,
+  "status": "exploratoria",
+  "evid": "exploratoria doutrina +5s 54.8% +10s 55.1% n=2028",
+  "ao_vivo": "1/1"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "struct_vwap_session_revert",
+  "prio": 0.5374,
+  "status": "exploratoria",
+  "evid": "exploratoria: jun-out/2026 +6s 55.1% +10s 54.7% n=2333; OOS 54.2% wl 53.5%",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "MINER",
+  "prio": 0.537,
+  "status": "exploratoria",
+  "evid": "20 regras; jun-out/2026 +6s 54,7% n=320",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "V6",
+  "prio": 0.535,
+  "status": "exploratoria",
+  "evid": "v6 jun-out/2026 +3-10s 54,2-55,8% n=249",
+  "ao_vivo": "0/0"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tag": "mr_streak_exhaustion_4",
+  "prio": 0.5338,
+  "status": "suspensa_latencia",
+  "evid": "exploratoria: jun-out/2026 +6s 54.8% +10s 54.4% n=1335; OOS 55.7% wl 54.7%",
+  "ao_vivo": "0/0",
+  "evid_suspensao": "28/11: +2 s jun-ago < 53,76% (regra); set-nov grupo suspenso 54,6% x mantidos 56,2%"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "tag": "CLIMAX",
+  "prio": 0.5319,
+  "status": "suspensa_latencia",
+  "evid": "exploratoria doutrina +5s 54.3% +10s 54.2% n=1624",
+  "ao_vivo": "0/0",
+  "evid_suspensao": "28/11: +2 s jun-ago < 53,76% (regra); set-nov grupo suspenso 54,6% x mantidos 56,2%"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tag": "CLIMAX",
+  "prio": 0.531,
+  "status": "suspensa_latencia",
+  "evid": "exploratoria doutrina +5s 54.1% +10s 54.2% n=1669",
+  "ao_vivo": "0/0",
+  "evid_suspensao": "28/11: +2 s jun-ago < 53,76% (regra); set-nov grupo suspenso 54,6% x mantidos 56,2%"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tag": "V8B_EXP",
+  "prio": 0.52,
+  "status": "exploratoria",
+  "evid": "v8b com confianca 0,53-0,56 (jun-out/2026 +6s ETH ~55,6-55,7% em 0,54-0,55); exploracao para gerar mais operacoes com autopsia",
+  "ao_vivo": "17/31"
+ }
+]

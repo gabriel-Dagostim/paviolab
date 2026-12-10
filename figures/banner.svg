@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PavioLab: laboratório quantitativo de velas de 5 minutos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#1a1a19"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <!-- velas decorativas: verde = alta, laranja = baixa -->
+  <g opacity="0.55" stroke-linecap="round">
+    <g stroke="#1baf7a" fill="#1baf7a">
+      <line x1="760" y1="150" x2="760" y2="236" stroke-width="2"/><rect x="751" y="168" width="18" height="52" rx="3"/>
+      <line x1="840" y1="98" x2="840" y2="190" stroke-width="2"/><rect x="831" y="112" width="18" height="60" rx="3"/>
+      <line x1="960" y1="64" x2="960" y2="150" stroke-width="2"/><rect x="951" y="78" width="18" height="56" rx="3"/>
+      <line x1="1080" y1="40" x2="1080" y2="128" stroke-width="2"/><rect x="1071" y="56" width="18" height="50" rx="3"/>
+    </g>
+    <g stroke="#eb6834" fill="#eb6834">
+      <line x1="800" y1="120" x2="800" y2="214" stroke-width="2"/><rect x="791" y="138" width="18" height="58" rx="3"/>
+      <line x1="880" y1="110" x2="880" y2="226" stroke-width="2"/><rect x="871" y="126" width="18" height="74" rx="3"/>
+      <line x1="920" y1="150" x2="920" y2="262" stroke-width="2"/><rect x="911" y="170" width="18" height="70" rx="3"/>
+      <line x1="1000" y1="70" x2="1000" y2="168" stroke-width="2"/><rect x="991" y="84" width="18" height="62" rx="3"/>
+      <line x1="1040" y1="92" x2="1040" y2="178" stroke-width="2"/><rect x="1031" y="104" width="18" height="50" rx="3"/>
+      <line x1="1120" y1="48" x2="1120" y2="150" stroke-width="2"/><rect x="1111" y="66" width="18" height="64" rx="3"/>
+    </g>
+  </g>
+  <line x1="700" y1="178" x2="1160" y2="178" stroke="#898781" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="1160" y="170" fill="#c3c2b7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end">equilíbrio 53,8%</text>
+  <text x="64" y="128" fill="#f0efec" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700">PavioLab</text>
+  <text x="66" y="172" fill="#c3c2b7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Laboratório quantitativo de velas de 5 minutos</text>
+  <text x="66" y="206" fill="#86b6ef" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17">dados públicos · validação fora da amostra · latência real · operação em conta demo</text>
+  <text x="66" y="258" fill="#898781" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">por Gabriel Dagostim · 2026</text>
+</svg>
